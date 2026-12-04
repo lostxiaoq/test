@@ -326,6 +326,19 @@
       "catchphrases": [
         "下一个"
       ]
+    },
+    "吴金水": {
+      "aliases": [
+        "吴金水",
+        "金水"
+      ],
+      "max_sentence": 25,
+      "banned": [
+        "谢谢"
+      ],
+      "catchphrases": [
+        "前年也这么说"
+      ]
     }
   }
 }
