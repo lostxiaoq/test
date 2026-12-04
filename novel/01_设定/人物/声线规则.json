@@ -246,6 +246,44 @@
       "catchphrases": [
         "多吃点"
       ]
+    },
+    "顾长林": {
+      "aliases": [
+        "顾长林",
+        "顾经理"
+      ],
+      "max_sentence": 35,
+      "banned": [
+        "我的问题"
+      ],
+      "catchphrases": [
+        "不归我管",
+        "是我的事"
+      ]
+    },
+    "罗胜": {
+      "aliases": [
+        "罗胜",
+        "罗经理"
+      ],
+      "max_sentence": 35,
+      "banned": [],
+      "catchphrases": [
+        "工单",
+        "算谁的"
+      ]
+    },
+    "钟海": {
+      "aliases": [
+        "钟海",
+        "钟工"
+      ],
+      "max_sentence": 35,
+      "banned": [],
+      "catchphrases": [
+        "站址清单",
+        "说清楚"
+      ]
     }
   }
 }
