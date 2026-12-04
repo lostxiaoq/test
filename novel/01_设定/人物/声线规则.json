@@ -311,6 +311,21 @@
       "catchphrases": [
         "打不通"
       ]
+    },
+    "韩东": {
+      "aliases": [
+        "韩东"
+      ],
+      "max_sentence": 15,
+      "banned": [
+        "我早就强调过",
+        "赋能",
+        "抓手",
+        "拉通"
+      ],
+      "catchphrases": [
+        "下一个"
+      ]
     }
   }
 }
