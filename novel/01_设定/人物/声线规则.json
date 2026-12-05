@@ -339,6 +339,14 @@
       "catchphrases": [
         "前年也这么说"
       ]
+    },
+    "小王": {
+      "aliases": [
+        "小王"
+      ],
+      "max_sentence": 35,
+      "banned": [],
+      "catchphrases": []
     }
   }
 }
