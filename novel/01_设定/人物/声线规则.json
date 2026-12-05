@@ -347,6 +347,20 @@
       "max_sentence": 35,
       "banned": [],
       "catchphrases": []
+    },
+    "曹坤": {
+      "aliases": [
+        "曹坤",
+        "曹专责"
+      ],
+      "max_sentence": 35,
+      "banned": [
+        "对不起"
+      ],
+      "catchphrases": [
+        "把把关",
+        "按规矩"
+      ]
     }
   }
 }
